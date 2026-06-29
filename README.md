@@ -96,9 +96,4 @@ This project has not only equipped us with valuable data science skills but has 
 
 ## Author
 
-- [Arindam Paul](https://www.linkedin.com/in/arindam-paul-19a085187/)
-
----
-
-## Reference
- - [Oasis Infobyte](https://oasisinfobyte.com/)
+- Kasarla Vishnu Vardhan 
